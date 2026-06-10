@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026 FIFA 월드컵 대시보드</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="header-title">
+        <span class="trophy-icon">🏆</span>
+        <div>
+          <h1>2026 FIFA 월드컵</h1>
+          <p class="subtitle">USA · Canada · Mexico · Jun 11 – Jul 19</p>
+        </div>
+      </div>
+      <div id="live-indicator" class="live-indicator hidden">
+        <span class="live-dot"></span>경기 진행 중
+      </div>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button class="tab active" data-tab="matches" role="tab">⚽ 경기 일정</button>
+    <button class="tab" data-tab="standings" role="tab">📊 그룹 순위</button>
+    <button class="tab" data-tab="bracket" role="tab">🏆 대진표</button>
+    <button class="tab" data-tab="scorers" role="tab">👟 득점 순위</button>
+  </nav>
+
+  <main>
+    <!-- 경기 일정 -->
+    <section id="tab-matches" class="tab-content active" role="tabpanel">
+      <div class="date-nav">
+        <button id="btn-prev" class="btn-nav" aria-label="이전 날">◀</button>
+        <button id="btn-today" class="btn-today">오늘</button>
+        <span id="date-display" class="date-display"></span>
+        <button id="btn-next" class="btn-nav" aria-label="다음 날">▶</button>
+      </div>
+      <div id="matches-list"></div>
+    </section>
+
+    <!-- 그룹 순위 -->
+    <section id="tab-standings" class="tab-content" role="tabpanel">
+      <div id="standings-grid"></div>
+    </section>
+
+    <!-- 대진표 -->
+    <section id="tab-bracket" class="tab-content" role="tabpanel">
+      <div id="bracket-container"></div>
+    </section>
+
+    <!-- 득점 순위 -->
+    <section id="tab-scorers" class="tab-content" role="tabpanel">
+      <div id="scorers-list"></div>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
